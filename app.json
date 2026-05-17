@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "KMTP Trader",
+    "slug": "kmtp-landingpage",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "kmtp",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0e1a"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "name": "KMTP Trader - Algoritmik İşlem Platformu",
+      "description": "Borsa İstanbul Kıymetli Madenler Piyasası için Algoritmik Altın Ticareti Çözümü",
+      "themeColor": "#F5A623",
+      "backgroundColor": "#0a0e1a"
+    },
+    "platforms": ["web", "ios", "android"],
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
